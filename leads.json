@@ -1,0 +1,1852 @@
+[
+  {
+    "Lead Date": {
+      "$date": "2025-09-20T00:00:00.000Z"
+    },
+    "Client Name": "Anita",
+    "Contact Person": "Ramu",
+    "Designation": "Manager",
+    "contact_number": "9902620704",
+    "State": "Telangana",
+    "District": "Nizamabad",
+    "Location": "Secunderabad",
+    "Pin Code ": "509876",
+    "Business_Type": "B2B",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 7",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "kg",
+    "Quantity": "45 kg",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "359",
+    "no_of_units": "18",
+    "Transaction Date": {
+      "$date": "2025-09-21T00:00:00.000Z"
+    },
+    "taxable_sale_value": "16155",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-04T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "No",
+    "userName": "aravind_admin",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 3231.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-27T00:00:00.000Z"
+    },
+    "Client Name": "Sunita",
+    "Contact Person": "Ramu",
+    "Designation": "Farmer",
+    "contact_number": "9219023924",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Khairatabad",
+    "Pin Code ": "504248",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Sprinklers",
+    "Product Name": "Sprinklers Product 3",
+    "Name of the Supplier": "AgroWorld",
+    "UoM": "units",
+    "Quantity": "27 units",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "397",
+    "no_of_units": "17",
+    "Transaction Date": {
+      "$date": "2025-10-29T00:00:00.000Z"
+    },
+    "taxable_sale_value": "10719",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-10T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "Yes",
+    "userName": "aravind_admin",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 1607.85
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-23T00:00:00.000Z"
+    },
+    "Client Name": "Kiran",
+    "Contact Person": "Chiru",
+    "Designation": "Manager",
+    "contact_number": "9605215639",
+    "State": "Telangana",
+    "District": "Nizamabad",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "501752",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 10",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "units",
+    "Quantity": "45 litre",
+    "Transportation": "FOB",
+    "unit_price_b2b": "171",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-10-25T00:00:00.000Z"
+    },
+    "taxable_sale_value": "7695",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-04T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 1539.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-07T00:00:00.000Z"
+    },
+    "Client Name": "Pooja",
+    "Contact Person": "Naresh",
+    "Designation": "Dealer",
+    "contact_number": "9586991415",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Secunderabad",
+    "Pin Code ": "508776",
+    "Business_Type": "B2C",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 2",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "kg",
+    "Quantity": "5 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "327",
+    "no_of_units": "10",
+    "Transaction Date": {
+      "$date": "2025-10-10T00:00:00.000Z"
+    },
+    "taxable_sale_value": "1635",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-12T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 163.5
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-21T00:00:00.000Z"
+    },
+    "Client Name": "Ravi",
+    "Contact Person": "Asha",
+    "Designation": "Dealer",
+    "contact_number": "9551345449",
+    "State": "Telangana",
+    "District": "Hyderabad",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "500718",
+    "Business_Type": "B2B",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Bio-Fertilizers",
+    "Product Name": "Bio-Fertilizers Product 8",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "units",
+    "Quantity": "15 litre",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "481",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-08-23T00:00:00.000Z"
+    },
+    "taxable_sale_value": "7215",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-01T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "No",
+    "userName": "rahul_executive",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 1443.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-15T00:00:00.000Z"
+    },
+    "Client Name": "Ajay",
+    "Contact Person": "Asha",
+    "Designation": "Farmer",
+    "contact_number": "9608904667",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Banjara Hills",
+    "Pin Code ": "501918",
+    "Business_Type": "B2C",
+    "Category": "Machinery",
+    "Sub_Category": "Tractor Attachments",
+    "Product Name": "Tractor Attachments Product 6",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "units",
+    "Quantity": "47 litre",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "295",
+    "no_of_units": "20",
+    "Transaction Date": {
+      "$date": "2025-10-18T00:00:00.000Z"
+    },
+    "taxable_sale_value": "13865",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-26T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "Yes",
+    "userName": "charanbot",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1386.5
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-10T00:00:00.000Z"
+    },
+    "Client Name": "Priya",
+    "Contact Person": "Naresh",
+    "Designation": "Dealer",
+    "contact_number": "9991254842",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Khairatabad",
+    "Pin Code ": "508711",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 6",
+    "Name of the Supplier": "AgroWorld",
+    "UoM": "kg",
+    "Quantity": "46 litre",
+    "Transportation": "CIF",
+    "unit_price_b2b": "171",
+    "no_of_units": "8",
+    "Transaction Date": {
+      "$date": "2025-09-11T00:00:00.000Z"
+    },
+    "taxable_sale_value": "7866",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-20T00:00:00.000Z"
+    },
+    "remarks": "Follow up",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 1179.9
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-10T00:00:00.000Z"
+    },
+    "Client Name": "Pooja",
+    "Contact Person": "Naresh",
+    "Designation": "Manager",
+    "contact_number": "9655647012",
+    "State": "Telangana",
+    "District": "Nizamabad",
+    "Location": "Secunderabad",
+    "Pin Code ": "503256",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 4",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "units",
+    "Quantity": "45 units",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "465",
+    "no_of_units": "14",
+    "Transaction Date": {
+      "$date": "2025-09-11T00:00:00.000Z"
+    },
+    "taxable_sale_value": "20925",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-15T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "Yes",
+    "userName": "aravind_admin",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 3138.75
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-27T00:00:00.000Z"
+    },
+    "Client Name": "Pooja",
+    "Contact Person": "Naresh",
+    "Designation": "Manager",
+    "contact_number": "9681401456",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Banjara Hills",
+    "Pin Code ": "507531",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Sprinklers",
+    "Product Name": "Sprinklers Product 5",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "units",
+    "Quantity": "7 litre",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "114",
+    "no_of_units": "5",
+    "Transaction Date": {
+      "$date": "2025-10-28T00:00:00.000Z"
+    },
+    "taxable_sale_value": "798",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-03T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "No",
+    "userName": "aravind_admin",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 79.8
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-11-03T00:00:00.000Z"
+    },
+    "Client Name": "Arjun",
+    "Contact Person": "Chiru",
+    "Designation": "Farmer",
+    "contact_number": "9333015012",
+    "State": "Telangana",
+    "District": "Jangoan",
+    "Location": "Banjara Hills",
+    "Pin Code ": "501735",
+    "Business_Type": "B2C",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 5",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "kg",
+    "Quantity": "39 units",
+    "Transportation": "FOB",
+    "unit_price_b2b": "493",
+    "no_of_units": "12",
+    "Transaction Date": {
+      "$date": "2025-11-06T00:00:00.000Z"
+    },
+    "taxable_sale_value": "19227",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-18T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "Yes",
+    "userName": "charanbot",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1922.7
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-30T00:00:00.000Z"
+    },
+    "Client Name": "Vikram",
+    "Contact Person": "Ramu",
+    "Designation": "Dealer",
+    "contact_number": "9468848252",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Hanamkonda",
+    "Pin Code ": "502631",
+    "Business_Type": "B2B",
+    "Category": "Pesticides",
+    "Sub_Category": "Fungicides",
+    "Product Name": "Fungicides Product 1",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "litre",
+    "Quantity": "19 units",
+    "Transportation": "CIF",
+    "unit_price_b2b": "478",
+    "no_of_units": "15",
+    "Transaction Date": {
+      "$date": "2025-11-02T00:00:00.000Z"
+    },
+    "taxable_sale_value": "9082",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-04T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "No",
+    "userName": "jane_smith",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 1816.4
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-23T00:00:00.000Z"
+    },
+    "Client Name": "Divya",
+    "Contact Person": "Ramu",
+    "Designation": "Farmer",
+    "contact_number": "9461059574",
+    "State": "Telangana",
+    "District": "Karimnagar",
+    "Location": "Banjara Hills",
+    "Pin Code ": "505560",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 6",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "kg",
+    "Quantity": "41 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "421",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-09-25T00:00:00.000Z"
+    },
+    "taxable_sale_value": "17261",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-06T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "No",
+    "userName": "rahul_executive",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1726.1
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-15T00:00:00.000Z"
+    },
+    "Client Name": "Rohit",
+    "Contact Person": "Asha",
+    "Designation": "Dealer",
+    "contact_number": "9750293012",
+    "State": "Telangana",
+    "District": "Karimnagar",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "500220",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Bio-Fertilizers",
+    "Product Name": "Bio-Fertilizers Product 5",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "kg",
+    "Quantity": "32 litre",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "169",
+    "no_of_units": "8",
+    "Transaction Date": {
+      "$date": "2025-10-16T00:00:00.000Z"
+    },
+    "taxable_sale_value": "5408",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-27T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "No",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 1081.6
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-27T00:00:00.000Z"
+    },
+    "Client Name": "Divya",
+    "Contact Person": "Sita",
+    "Designation": "Farmer",
+    "contact_number": "9991212472",
+    "State": "Telangana",
+    "District": "Karimnagar",
+    "Location": "Hanamkonda",
+    "Pin Code ": "502262",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Sprinklers",
+    "Product Name": "Sprinklers Product 5",
+    "Name of the Supplier": "Vishwa Agro Tech",
+    "UoM": "units",
+    "Quantity": "27 units",
+    "Transportation": "FOB",
+    "unit_price_b2b": "492",
+    "no_of_units": "10",
+    "Transaction Date": {
+      "$date": "2025-08-28T00:00:00.000Z"
+    },
+    "taxable_sale_value": "13284",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-11T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "No",
+    "userName": "aravind_admin",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 2656.8
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-09T00:00:00.000Z"
+    },
+    "Client Name": "Kalyan",
+    "Contact Person": "Ramu",
+    "Designation": "Manager",
+    "contact_number": "9422574424",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "502896",
+    "Business_Type": "B2B",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Bio-Fertilizers",
+    "Product Name": "Bio-Fertilizers Product 1",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "litre",
+    "Quantity": "16 litre",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "223",
+    "no_of_units": "16",
+    "Transaction Date": {
+      "$date": "2025-09-10T00:00:00.000Z"
+    },
+    "taxable_sale_value": "3568",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-16T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "No",
+    "userName": "charanbot",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 535.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-24T00:00:00.000Z"
+    },
+    "Client Name": "Pooja",
+    "Contact Person": "Chiru",
+    "Designation": "CEO",
+    "contact_number": "9608856444",
+    "State": "Telangana",
+    "District": "Hyderabad",
+    "Location": "Khairatabad",
+    "Pin Code ": "507523",
+    "Business_Type": "B2C",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Sprinklers",
+    "Product Name": "Sprinklers Product 10",
+    "Name of the Supplier": "AgroWorld",
+    "UoM": "litre",
+    "Quantity": "28 litre",
+    "Transportation": "CIF",
+    "unit_price_b2b": "170",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-08-27T00:00:00.000Z"
+    },
+    "taxable_sale_value": "4760",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-08-30T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 952.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-05T00:00:00.000Z"
+    },
+    "Client Name": "Ajay",
+    "Contact Person": "Chiru",
+    "Designation": "Farmer",
+    "contact_number": "9116939176",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Secunderabad",
+    "Pin Code ": "505851",
+    "Business_Type": "B2C",
+    "Category": "Seeds",
+    "Sub_Category": "Hybrid Seeds",
+    "Product Name": "Hybrid Seeds Product 3",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "kg",
+    "Quantity": "46 units",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "328",
+    "no_of_units": "19",
+    "Transaction Date": {
+      "$date": "2025-10-06T00:00:00.000Z"
+    },
+    "taxable_sale_value": "15088",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-11T00:00:00.000Z"
+    },
+    "remarks": "Follow up",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 2263.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-22T00:00:00.000Z"
+    },
+    "Client Name": "Suresh",
+    "Contact Person": "Chiru",
+    "Designation": "Manager",
+    "contact_number": "9366382609",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Secunderabad",
+    "Pin Code ": "508879",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Fertilizers",
+    "Product Name": "Fertilizers Product 1",
+    "Name of the Supplier": "AgroWorld",
+    "UoM": "kg",
+    "Quantity": "16 kg",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "261",
+    "no_of_units": "10",
+    "Transaction Date": {
+      "$date": "2025-10-25T00:00:00.000Z"
+    },
+    "taxable_sale_value": "4176",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-06T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "No",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 835.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-19T00:00:00.000Z"
+    },
+    "Client Name": "Ravi",
+    "Contact Person": "Naresh",
+    "Designation": "Farmer",
+    "contact_number": "9262739516",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Hanamkonda",
+    "Pin Code ": "501278",
+    "Business_Type": "B2B",
+    "Category": "Machinery",
+    "Sub_Category": "Tractor Attachments",
+    "Product Name": "Tractor Attachments Product 1",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "litre",
+    "Quantity": "30 litre",
+    "Transportation": "CIF",
+    "unit_price_b2b": "439",
+    "no_of_units": "9",
+    "Transaction Date": {
+      "$date": "2025-10-20T00:00:00.000Z"
+    },
+    "taxable_sale_value": "13170",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-28T00:00:00.000Z"
+    },
+    "remarks": "Follow up",
+    "is_it_converted": "No",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1317.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-01T00:00:00.000Z"
+    },
+    "Client Name": "Kiran",
+    "Contact Person": "Asha",
+    "Designation": "Dealer",
+    "contact_number": "9674220531",
+    "State": "Telangana",
+    "District": "Jangoan",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "509079",
+    "Business_Type": "B2C",
+    "Category": "Seeds",
+    "Sub_Category": "Vegetable Seeds",
+    "Product Name": "Vegetable Seeds Product 2",
+    "Name of the Supplier": "FarmHub",
+    "UoM": "units",
+    "Quantity": "27 litre",
+    "Transportation": "FOB",
+    "unit_price_b2b": "394",
+    "no_of_units": "12",
+    "Transaction Date": {
+      "$date": "2025-10-03T00:00:00.000Z"
+    },
+    "taxable_sale_value": "10638",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-09T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1063.8
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-15T00:00:00.000Z"
+    },
+    "Client Name": "Rajesh",
+    "Contact Person": "Naresh",
+    "Designation": "Farmer",
+    "contact_number": "9257637021",
+    "State": "Telangana",
+    "District": "Hyderabad",
+    "Location": "Secunderabad",
+    "Pin Code ": "508962",
+    "Business_Type": "B2C",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 5",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "units",
+    "Quantity": "21 kg",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "129",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-09-17T00:00:00.000Z"
+    },
+    "taxable_sale_value": "2709",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-25T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "No",
+    "userName": "jane_smith",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 541.8
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-11-12T00:00:00.000Z"
+    },
+    "Client Name": "Anita",
+    "Contact Person": "Ramu",
+    "Designation": "Dealer",
+    "contact_number": "9257897547",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Khairatabad",
+    "Pin Code ": "504219",
+    "Business_Type": "B2C",
+    "Category": "Machinery",
+    "Sub_Category": "Harvesters",
+    "Product Name": "Harvesters Product 8",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "units",
+    "Quantity": "22 litre",
+    "Transportation": "CIF",
+    "unit_price_b2b": "403",
+    "no_of_units": "14",
+    "Transaction Date": {
+      "$date": "2025-11-13T00:00:00.000Z"
+    },
+    "taxable_sale_value": "8866",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-19T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "No",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 1773.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-11T00:00:00.000Z"
+    },
+    "Client Name": "Lakshmi",
+    "Contact Person": "Naresh",
+    "Designation": "Manager",
+    "contact_number": "9889787179",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Hanamkonda",
+    "Pin Code ": "501425",
+    "Business_Type": "B2B",
+    "Category": "Pesticides",
+    "Sub_Category": "Herbicides",
+    "Product Name": "Herbicides Product 4",
+    "Name of the Supplier": "FarmHub",
+    "UoM": "litre",
+    "Quantity": "36 litre",
+    "Transportation": "FOB",
+    "unit_price_b2b": "157",
+    "no_of_units": "6",
+    "Transaction Date": {
+      "$date": "2025-10-13T00:00:00.000Z"
+    },
+    "taxable_sale_value": "5652",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-21T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 565.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-10T00:00:00.000Z"
+    },
+    "Client Name": "Rohit",
+    "Contact Person": "Chiru",
+    "Designation": "CEO",
+    "contact_number": "9896651897",
+    "State": "Telangana",
+    "District": "Warangal",
+    "Location": "Hanamkonda",
+    "Pin Code ": "505213",
+    "Business_Type": "B2C",
+    "Category": "Pesticides",
+    "Sub_Category": "Insecticides",
+    "Product Name": "Insecticides Product 1",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "litre",
+    "Quantity": "32 kg",
+    "Transportation": "FOB",
+    "unit_price_b2b": "373",
+    "no_of_units": "15",
+    "Transaction Date": {
+      "$date": "2025-09-12T00:00:00.000Z"
+    },
+    "taxable_sale_value": "11936",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-21T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1193.6
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-30T00:00:00.000Z"
+    },
+    "Client Name": "Sneha",
+    "Contact Person": "Sita",
+    "Designation": "Dealer",
+    "contact_number": "9641989264",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "500148",
+    "Business_Type": "B2B",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 6",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "units",
+    "Quantity": "39 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "377",
+    "no_of_units": "12",
+    "Transaction Date": {
+      "$date": "2025-08-31T00:00:00.000Z"
+    },
+    "taxable_sale_value": "14703",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-06T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "No",
+    "userName": "jane_smith",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 2205.45
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-26T00:00:00.000Z"
+    },
+    "Client Name": "Sunita",
+    "Contact Person": "Ramu",
+    "Designation": "Manager",
+    "contact_number": "9342697586",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Banjara Hills",
+    "Pin Code ": "507270",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 9",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "litre",
+    "Quantity": "42 units",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "363",
+    "no_of_units": "8",
+    "Transaction Date": {
+      "$date": "2025-08-29T00:00:00.000Z"
+    },
+    "taxable_sale_value": "15246",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-06T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 3049.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-19T00:00:00.000Z"
+    },
+    "Client Name": "Kalyan",
+    "Contact Person": "Asha",
+    "Designation": "CEO",
+    "contact_number": "9351576981",
+    "State": "Telangana",
+    "District": "Karimnagar",
+    "Location": "Secunderabad",
+    "Pin Code ": "508114",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 10",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "litre",
+    "Quantity": "12 litre",
+    "Transportation": "FOB",
+    "unit_price_b2b": "265",
+    "no_of_units": "17",
+    "Transaction Date": {
+      "$date": "2025-09-22T00:00:00.000Z"
+    },
+    "taxable_sale_value": "3180",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-03T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 636.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-21T00:00:00.000Z"
+    },
+    "Client Name": "Priya",
+    "Contact Person": "Ramu",
+    "Designation": "Manager",
+    "contact_number": "9891419894",
+    "State": "Telangana",
+    "District": "Jangoan",
+    "Location": "Khairatabad",
+    "Pin Code ": "506379",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 7",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "kg",
+    "Quantity": "35 kg",
+    "Transportation": "FOB",
+    "unit_price_b2b": "486",
+    "no_of_units": "10",
+    "Transaction Date": {
+      "$date": "2025-10-23T00:00:00.000Z"
+    },
+    "taxable_sale_value": "17010",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-26T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "No",
+    "userName": "charanbot",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1701.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-27T00:00:00.000Z"
+    },
+    "Client Name": "Divya",
+    "Contact Person": "Naresh",
+    "Designation": "Farmer",
+    "contact_number": "9492997462",
+    "State": "Telangana",
+    "District": "Warangal",
+    "Location": "Banjara Hills",
+    "Pin Code ": "500648",
+    "Business_Type": "B2B",
+    "Category": "Machinery",
+    "Sub_Category": "Tractor Attachments",
+    "Product Name": "Tractor Attachments Product 2",
+    "Name of the Supplier": "Vishwa Agro Tech",
+    "UoM": "kg",
+    "Quantity": "28 kg",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "289",
+    "no_of_units": "18",
+    "Transaction Date": {
+      "$date": "2025-09-29T00:00:00.000Z"
+    },
+    "taxable_sale_value": "8092",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-09T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 809.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-19T00:00:00.000Z"
+    },
+    "Client Name": "Divya",
+    "Contact Person": "Ramu",
+    "Designation": "Farmer",
+    "contact_number": "9675810897",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Secunderabad",
+    "Pin Code ": "501028",
+    "Business_Type": "B2B",
+    "Category": "Pesticides",
+    "Sub_Category": "Fungicides",
+    "Product Name": "Fungicides Product 6",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "kg",
+    "Quantity": "46 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "294",
+    "no_of_units": "9",
+    "Transaction Date": {
+      "$date": "2025-09-20T00:00:00.000Z"
+    },
+    "taxable_sale_value": "13524",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-03T00:00:00.000Z"
+    },
+    "remarks": "Follow up",
+    "is_it_converted": "No",
+    "userName": "jane_smith",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 2704.8
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-22T00:00:00.000Z"
+    },
+    "Client Name": "Sunita",
+    "Contact Person": "Asha",
+    "Designation": "Farmer",
+    "contact_number": "9428258429",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Khairatabad",
+    "Pin Code ": "507730",
+    "Business_Type": "B2B",
+    "Category": "Seeds",
+    "Sub_Category": "Vegetable Seeds",
+    "Product Name": "Vegetable Seeds Product 7",
+    "Name of the Supplier": "Vishwa Agro Tech",
+    "UoM": "litre",
+    "Quantity": "47 litre",
+    "Transportation": "CIF",
+    "unit_price_b2b": "216",
+    "no_of_units": "19",
+    "Transaction Date": {
+      "$date": "2025-08-25T00:00:00.000Z"
+    },
+    "taxable_sale_value": "10152",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-08-31T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "No",
+    "userName": "aravind_admin",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1015.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-30T00:00:00.000Z"
+    },
+    "Client Name": "Kalyan",
+    "Contact Person": "Asha",
+    "Designation": "Farmer",
+    "contact_number": "9660818887",
+    "State": "Telangana",
+    "District": "Jangoan",
+    "Location": "Hanamkonda",
+    "Pin Code ": "506599",
+    "Business_Type": "B2C",
+    "Category": "Machinery",
+    "Sub_Category": "Tractor Attachments",
+    "Product Name": "Tractor Attachments Product 7",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "units",
+    "Quantity": "20 kg",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "434",
+    "no_of_units": "15",
+    "Transaction Date": {
+      "$date": "2025-11-01T00:00:00.000Z"
+    },
+    "taxable_sale_value": "8680",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-12T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "No",
+    "userName": "charanbot",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 868.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-28T00:00:00.000Z"
+    },
+    "Client Name": "Sunita",
+    "Contact Person": "Asha",
+    "Designation": "CEO",
+    "contact_number": "9235835938",
+    "State": "Telangana",
+    "District": "Jangoan",
+    "Location": "Banjara Hills",
+    "Pin Code ": "500482",
+    "Business_Type": "B2B",
+    "Category": "Seeds",
+    "Sub_Category": "Vegetable Seeds",
+    "Product Name": "Vegetable Seeds Product 1",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "units",
+    "Quantity": "18 kg",
+    "Transportation": "FOB",
+    "unit_price_b2b": "309",
+    "no_of_units": "6",
+    "Transaction Date": {
+      "$date": "2025-10-31T00:00:00.000Z"
+    },
+    "taxable_sale_value": "5562",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-09T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "No",
+    "userName": "charanbot",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 834.3
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-22T00:00:00.000Z"
+    },
+    "Client Name": "Priya",
+    "Contact Person": "Ramu",
+    "Designation": "Manager",
+    "contact_number": "9596590356",
+    "State": "Telangana",
+    "District": "Adilabad",
+    "Location": "Khairatabad",
+    "Pin Code ": "508193",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 1",
+    "Name of the Supplier": "Vishwa Agro Tech",
+    "UoM": "kg",
+    "Quantity": "40 kg",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "473",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-09-25T00:00:00.000Z"
+    },
+    "taxable_sale_value": "18920",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-04T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1892.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-31T00:00:00.000Z"
+    },
+    "Client Name": "Rohit",
+    "Contact Person": "Naresh",
+    "Designation": "CEO",
+    "contact_number": "9378650545",
+    "State": "Telangana",
+    "District": "Nizamabad",
+    "Location": "Secunderabad",
+    "Pin Code ": "509539",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 10",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "litre",
+    "Quantity": "32 units",
+    "Transportation": "CIF",
+    "unit_price_b2b": "362",
+    "no_of_units": "17",
+    "Transaction Date": {
+      "$date": "2025-09-03T00:00:00.000Z"
+    },
+    "taxable_sale_value": "11584",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-05T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "No",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 2316.8
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-31T00:00:00.000Z"
+    },
+    "Client Name": "Ravi",
+    "Contact Person": "Ramu",
+    "Designation": "Dealer",
+    "contact_number": "9465493727",
+    "State": "Telangana",
+    "District": "Warangal",
+    "Location": "Khairatabad",
+    "Pin Code ": "508005",
+    "Business_Type": "B2C",
+    "Category": "Seeds",
+    "Sub_Category": "Vegetable Seeds",
+    "Product Name": "Vegetable Seeds Product 7",
+    "Name of the Supplier": "BioAgri",
+    "UoM": "units",
+    "Quantity": "42 litre",
+    "Transportation": "FOB",
+    "unit_price_b2b": "421",
+    "no_of_units": "18",
+    "Transaction Date": {
+      "$date": "2025-11-01T00:00:00.000Z"
+    },
+    "taxable_sale_value": "17682",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-05T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 2652.3
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-19T00:00:00.000Z"
+    },
+    "Client Name": "Pooja",
+    "Contact Person": "Chiru",
+    "Designation": "Manager",
+    "contact_number": "9661188388",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Banjara Hills",
+    "Pin Code ": "506671",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 2",
+    "Name of the Supplier": "FarmHub",
+    "UoM": "litre",
+    "Quantity": "9 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "100",
+    "no_of_units": "19",
+    "Transaction Date": {
+      "$date": "2025-08-22T00:00:00.000Z"
+    },
+    "taxable_sale_value": "900",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-08-24T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "Yes",
+    "userName": "aravind_admin",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 90.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-28T00:00:00.000Z"
+    },
+    "Client Name": "Rajesh",
+    "Contact Person": "Sita",
+    "Designation": "Farmer",
+    "contact_number": "9612575005",
+    "State": "Telangana",
+    "District": "Warangal",
+    "Location": "Secunderabad",
+    "Pin Code ": "509307",
+    "Business_Type": "B2B",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Soil Conditioners",
+    "Product Name": "Soil Conditioners Product 8",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "kg",
+    "Quantity": "30 litre",
+    "Transportation": "FOB",
+    "unit_price_b2b": "178",
+    "no_of_units": "14",
+    "Transaction Date": {
+      "$date": "2025-10-31T00:00:00.000Z"
+    },
+    "taxable_sale_value": "5340",
+    "source_of_business": "Referral",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-03T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 801.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-23T00:00:00.000Z"
+    },
+    "Client Name": "Rohit",
+    "Contact Person": "Chiru",
+    "Designation": "Dealer",
+    "contact_number": "9742267285",
+    "State": "Telangana",
+    "District": "Hyderabad",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "505578",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Sprinklers",
+    "Product Name": "Sprinklers Product 2",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "kg",
+    "Quantity": "7 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "277",
+    "no_of_units": "18",
+    "Transaction Date": {
+      "$date": "2025-08-24T00:00:00.000Z"
+    },
+    "taxable_sale_value": "1939",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-01T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "No",
+    "userName": "jane_smith",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 290.85
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-11-12T00:00:00.000Z"
+    },
+    "Client Name": "Naveen",
+    "Contact Person": "Ramu",
+    "Designation": "Manager",
+    "contact_number": "9357689249",
+    "State": "Telangana",
+    "District": "Hyderabad",
+    "Location": "Khairatabad",
+    "Pin Code ": "506062",
+    "Business_Type": "B2C",
+    "Category": "Pesticides",
+    "Sub_Category": "Insecticides",
+    "Product Name": "Insecticides Product 9",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "kg",
+    "Quantity": "47 litre",
+    "Transportation": "FOB",
+    "unit_price_b2b": "240",
+    "no_of_units": "9",
+    "Transaction Date": {
+      "$date": "2025-11-13T00:00:00.000Z"
+    },
+    "taxable_sale_value": "11280",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-26T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "Yes",
+    "userName": "rahul_executive",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 2256.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-11T00:00:00.000Z"
+    },
+    "Client Name": "Ajay",
+    "Contact Person": "Naresh",
+    "Designation": "Dealer",
+    "contact_number": "9515371099",
+    "State": "Telangana",
+    "District": "Mahbubnagar",
+    "Location": "Banjara Hills",
+    "Pin Code ": "505444",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Sprinklers",
+    "Product Name": "Sprinklers Product 2",
+    "Name of the Supplier": "FarmHub",
+    "UoM": "kg",
+    "Quantity": "11 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "386",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-09-14T00:00:00.000Z"
+    },
+    "taxable_sale_value": "4246",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-21T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "Yes",
+    "userName": "aravind_admin",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 849.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-10T00:00:00.000Z"
+    },
+    "Client Name": "Kalyan",
+    "Contact Person": "Asha",
+    "Designation": "CEO",
+    "contact_number": "9316917074",
+    "State": "Telangana",
+    "District": "Karimnagar",
+    "Location": "Banjara Hills",
+    "Pin Code ": "504923",
+    "Business_Type": "B2C",
+    "Category": "Crop Nutrition",
+    "Sub_Category": "Fertilizers",
+    "Product Name": "Fertilizers Product 7",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "kg",
+    "Quantity": "13 litre",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "407",
+    "no_of_units": "6",
+    "Transaction Date": {
+      "$date": "2025-09-12T00:00:00.000Z"
+    },
+    "taxable_sale_value": "5291",
+    "source_of_business": "Walk-in",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-24T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "Yes",
+    "userName": "jane_smith",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 529.1
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-21T00:00:00.000Z"
+    },
+    "Client Name": "Pooja",
+    "Contact Person": "Naresh",
+    "Designation": "Farmer",
+    "contact_number": "9622316808",
+    "State": "Telangana",
+    "District": "Karimnagar",
+    "Location": "Secunderabad",
+    "Pin Code ": "502123",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 5",
+    "Name of the Supplier": "AgroWorld",
+    "UoM": "units",
+    "Quantity": "9 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "188",
+    "no_of_units": "6",
+    "Transaction Date": {
+      "$date": "2025-08-24T00:00:00.000Z"
+    },
+    "taxable_sale_value": "1692",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-08-31T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "No",
+    "userName": "charanbot",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 338.4
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-17T00:00:00.000Z"
+    },
+    "Client Name": "Divya",
+    "Contact Person": "Ramu",
+    "Designation": "Dealer",
+    "contact_number": "9260516458",
+    "State": "Telangana",
+    "District": "Jangoan",
+    "Location": "Banjara Hills",
+    "Pin Code ": "508661",
+    "Business_Type": "B2B",
+    "Category": "Seeds",
+    "Sub_Category": "Organic Seeds",
+    "Product Name": "Organic Seeds Product 4",
+    "Name of the Supplier": "AgroWorld",
+    "UoM": "kg",
+    "Quantity": "46 kg",
+    "Transportation": "FOB",
+    "unit_price_b2b": "278",
+    "no_of_units": "16",
+    "Transaction Date": {
+      "$date": "2025-09-18T00:00:00.000Z"
+    },
+    "taxable_sale_value": "12788",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-29T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "No",
+    "userName": "charanbot",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 1918.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-08-15T00:00:00.000Z"
+    },
+    "Client Name": "Manisha",
+    "Contact Person": "Chiru",
+    "Designation": "Farmer",
+    "contact_number": "9995952932",
+    "State": "Telangana",
+    "District": "Nizamabad",
+    "Location": "Banjara Hills",
+    "Pin Code ": "501389",
+    "Business_Type": "B2C",
+    "Category": "Seeds",
+    "Sub_Category": "Vegetable Seeds",
+    "Product Name": "Vegetable Seeds Product 9",
+    "Name of the Supplier": "AgriZone",
+    "UoM": "litre",
+    "Quantity": "8 litre",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "131",
+    "no_of_units": "7",
+    "Transaction Date": {
+      "$date": "2025-08-18T00:00:00.000Z"
+    },
+    "taxable_sale_value": "1048",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-08-24T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "Yes",
+    "userName": "aravind_admin",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 157.2
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-06T00:00:00.000Z"
+    },
+    "Client Name": "Rohit",
+    "Contact Person": "Ramu",
+    "Designation": "Manager",
+    "contact_number": "9428321291",
+    "State": "Telangana",
+    "District": "Warangal",
+    "Location": "Banjara Hills",
+    "Pin Code ": "506006",
+    "Business_Type": "B2C",
+    "Category": "Pesticides",
+    "Sub_Category": "Fungicides",
+    "Product Name": "Fungicides Product 8",
+    "Name of the Supplier": "FarmHub",
+    "UoM": "litre",
+    "Quantity": "26 units",
+    "Transportation": "EX-FACTORY",
+    "unit_price_b2b": "388",
+    "no_of_units": "14",
+    "Transaction Date": {
+      "$date": "2025-10-08T00:00:00.000Z"
+    },
+    "taxable_sale_value": "10088",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-11T00:00:00.000Z"
+    },
+    "remarks": "Cold Lead",
+    "is_it_converted": "No",
+    "userName": "aravind_admin",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 10,
+    "agrifabrix_commission": 1008.8
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-17T00:00:00.000Z"
+    },
+    "Client Name": "Sunita",
+    "Contact Person": "Ramu",
+    "Designation": "Dealer",
+    "contact_number": "9757041600",
+    "State": "Telangana",
+    "District": "Nizamabad",
+    "Location": "Hanamkonda",
+    "Pin Code ": "506378",
+    "Business_Type": "B2B",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Sprinklers",
+    "Product Name": "Sprinklers Product 10",
+    "Name of the Supplier": "AgroWorld",
+    "UoM": "kg",
+    "Quantity": "47 units",
+    "Transportation": "FOB",
+    "unit_price_b2b": "218",
+    "no_of_units": "6",
+    "Transaction Date": {
+      "$date": "2025-10-18T00:00:00.000Z"
+    },
+    "taxable_sale_value": "10246",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-10-27T00:00:00.000Z"
+    },
+    "remarks": "Interested",
+    "is_it_converted": "No",
+    "userName": "charanbot",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 1536.9
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-09-12T00:00:00.000Z"
+    },
+    "Client Name": "Pooja",
+    "Contact Person": "Sita",
+    "Designation": "Dealer",
+    "contact_number": "9502189038",
+    "State": "Telangana",
+    "District": "Hyderabad",
+    "Location": "Hanamkonda",
+    "Pin Code ": "506892",
+    "Business_Type": "B2C",
+    "Category": "Irrigation Equipment",
+    "Sub_Category": "Drip Kits",
+    "Product Name": "Drip Kits Product 3",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "kg",
+    "Quantity": "24 kg",
+    "Transportation": "CIF",
+    "unit_price_b2b": "450",
+    "no_of_units": "19",
+    "Transaction Date": {
+      "$date": "2025-09-15T00:00:00.000Z"
+    },
+    "taxable_sale_value": "10800",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-09-18T00:00:00.000Z"
+    },
+    "remarks": "Pending",
+    "is_it_converted": "Yes",
+    "userName": "aravind_admin",
+    "userRole": "executive",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 2160.0
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-27T00:00:00.000Z"
+    },
+    "Client Name": "Sneha",
+    "Contact Person": "Chiru",
+    "Designation": "Farmer",
+    "contact_number": "9767572590",
+    "State": "Telangana",
+    "District": "Jangoan",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "501874",
+    "Business_Type": "B2C",
+    "Category": "Machinery",
+    "Sub_Category": "Harvesters",
+    "Product Name": "Harvesters Product 7",
+    "Name of the Supplier": "Vishwa Agro Tech",
+    "UoM": "units",
+    "Quantity": "18 units",
+    "Transportation": "FOB",
+    "unit_price_b2b": "258",
+    "no_of_units": "12",
+    "Transaction Date": {
+      "$date": "2025-10-29T00:00:00.000Z"
+    },
+    "taxable_sale_value": "4644",
+    "source_of_business": "Web",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-09T00:00:00.000Z"
+    },
+    "remarks": "Follow up",
+    "is_it_converted": "No",
+    "userName": "aravind_admin",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 15,
+    "agrifabrix_commission": 696.6
+  },
+  {
+    "Lead Date": {
+      "$date": "2025-10-27T00:00:00.000Z"
+    },
+    "Client Name": "Suresh",
+    "Contact Person": "Naresh",
+    "Designation": "CEO",
+    "contact_number": "9765793139",
+    "State": "Telangana",
+    "District": "Karimnagar",
+    "Location": "Raghunathapalle",
+    "Pin Code ": "502045",
+    "Business_Type": "B2B",
+    "Category": "Machinery",
+    "Sub_Category": "Tractor Attachments",
+    "Product Name": "Tractor Attachments Product 10",
+    "Name of the Supplier": "GreenGrow",
+    "UoM": "litre",
+    "Quantity": "28 kg",
+    "Transportation": "FOB",
+    "unit_price_b2b": "246",
+    "no_of_units": "13",
+    "Transaction Date": {
+      "$date": "2025-10-28T00:00:00.000Z"
+    },
+    "taxable_sale_value": "6888",
+    "source_of_business": "Direct",
+    "Expected Date of Conversion": {
+      "$date": "2025-11-03T00:00:00.000Z"
+    },
+    "remarks": "Good",
+    "is_it_converted": "Yes",
+    "userName": "aravind_admin",
+    "userRole": "admin",
+    "agrifabrix_commission_percentage": 20,
+    "agrifabrix_commission": 1377.6
+  }
+]
